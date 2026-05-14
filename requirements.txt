@@ -1,0 +1,16 @@
+flask
+pymupdf
+sentence-transformers
+faiss-cpu
+spacy
+langdetect
+pandas
+scikit-learn
+numpy
+groq
+flask-session
+python-dotenv
+bcrypt
+easyocr
+pdf2image
+pillow
